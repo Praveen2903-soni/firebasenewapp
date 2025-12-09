@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "493363755926",
+    "project_id": "swiggyinstamart-4dc3e",
+    "storage_bucket": "swiggyinstamart-4dc3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493363755926:android:77295f1da12a41a07e3bb7",
+        "android_client_info": {
+          "package_name": "praveen.firebase.app.firebaseappnew1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493363755926-16nd75oqbo4p97m2siu419kvukmk6bh3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "praveen.firebase.app.firebaseappnew1",
+            "certificate_hash": "60bd753b03f5b3f05f35862f5a6ac48f0b650d89"
+          }
+        },
+        {
+          "client_id": "493363755926-uav728rb9cee1l24df29q9gclbsvi7lf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnbXY9P2MtZg9kBvJgkFcRmlkzYM61-zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493363755926-uav728rb9cee1l24df29q9gclbsvi7lf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
